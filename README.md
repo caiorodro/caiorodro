@@ -12,6 +12,7 @@ Criei e mantenho o ecossistema **Zion PDV**, com frente de caixa, delivery, aten
 
 | Projeto | O que resolve | Stack |
 |---|---|---|
+| [**zion-delivery**](https://github.com/caiorodro/zion-delivery) | Gerenciador de delivery que concentra os pedidos de iFood, 99Food, Keeta, Zé Delivery, Anota Aí, Goomer e Cardápio Web numa tela só, integrado a caixa, estoque, financeiro e NFC-e | FastAPI · Flet · MySQL · OAuth2/HMAC · pythonnet (.NET) |
 | [**zion-mesa**](https://github.com/caiorodro/zion-mesa) | Atendimento de mesas com app do garçom, TEF, NFC-e e controle de caixa | FastAPI · Flet · MySQL · pythonnet (.NET) |
 | [**zion-nfse**](https://github.com/caiorodro/zion-nfse) | NFS-e no padrão nacional emitida a partir dos recebimentos no banco (Cora/InfinitePay), com emissão automática quando o cliente paga | FastAPI · Flet · lxml · cryptography · ReportLab |
 | [**zion-autocafe**](https://github.com/caiorodro/zion-autocafe) | Totem de autoatendimento para cafeterias, com painel admin, harmonização, TEF e fila de pedidos resiliente | Flet · MySQL · bcrypt |
@@ -24,6 +25,7 @@ Criei e mantenho o ecossistema **Zion PDV**, com frente de caixa, delivery, aten
 
 - **Sistemas sob medida** para bares, restaurantes, adegas, cafeterias e prestadores de serviço
 - **Integração fiscal**: NFC-e, NFS-e padrão nacional, certificado A1, XML assinado e validação XSD
+- **Integração com plataformas de delivery**: iFood, 99Food, Keeta, Zé Delivery, Anota Aí, Goomer e Cardápio Web, com recebimento confiável (outbox) e status sincronizado
 - **Integração de pagamentos e bancos**: TEF, PIX, Banco Cora (mTLS/OAuth), InfinitePay e webhooks
 - **APIs REST** em FastAPI, com autenticação JWT, idempotência e documentação Swagger
 - **Interfaces desktop e web** em Python com Flet
