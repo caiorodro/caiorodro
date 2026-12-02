@@ -16,6 +16,7 @@ Criei e mantenho o ecossistema **Zion PDV**, com frente de caixa, delivery, aten
 | [**zion-mesa**](https://github.com/caiorodro/zion-mesa) | Atendimento de mesas com app do garçom, TEF, NFC-e e controle de caixa | FastAPI · Flet · MySQL · pythonnet (.NET) |
 | [**zion-nfse**](https://github.com/caiorodro/zion-nfse) | NFS-e no padrão nacional emitida a partir dos recebimentos no banco (Cora/InfinitePay), com emissão automática quando o cliente paga | FastAPI · Flet · lxml · cryptography · ReportLab |
 | [**zion-autocafe**](https://github.com/caiorodro/zion-autocafe) | Totem de autoatendimento para cafeterias, com painel admin, harmonização, TEF e fila de pedidos resiliente | Flet · MySQL · bcrypt |
+| [**zion-skill**](https://github.com/caiorodro/zion-skill) | Skill do Claude Code com um ano de experiência no ecossistema: arquitetura, offline-first, integrações, fiscal, deploy Linux e catálogo de bugs de produção | Claude Code · Markdown |
 
 *Outros projetos serão publicados em breve.*
 
